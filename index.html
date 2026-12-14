@@ -1,47 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jessica Rouillon</title>
-    <link rel="stylesheet" href="styles.css">
-    <script defer src="script.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jessica Rouillon — Fullstack developer</title>
+  <meta name="description" content="Jessica Rouillon: fullstack developer in renewable energy. Apps, projects and contact.">
+  <meta name="theme-color" content="#050505">
+  <meta property="og:title" content="Jessica Rouillon — Fullstack developer">
+  <meta property="og:description" content="Fullstack developer in renewable energy. Apps, projects and contact.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jessicarouillon.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script defer src="script.js"></script>
 </head>
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    
-    <section id="home" class="hero">
-        <h1>Welcome to My Portfolio</h1>
-        <p>I'm a passionate developer creating beautiful and functional experiences.</p>
+  <a class="skip" href="#apps" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Jessica Rouillon, back to top" data-i18n-aria="aria.brand">JR<span>.</span></a>
+      <nav aria-label="Main" data-i18n-aria="aria.nav">
+        <ul>
+          <li><a href="#apps" data-i18n="nav.apps">Apps</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang" role="group" aria-label="Language" data-i18n-aria="aria.lang">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="typing mono" aria-hidden="true"><span class="prompt">&gt;</span> <span id="typed">fullstack developer</span><span class="caret"></span></p>
+      <h1 id="hero-title"><span class="line"><span>Jessica</span></span><span class="line"><span>Rouillon<i class="dot">.</i></span></span></h1>
+      <p class="lede" data-i18n="hero.lede">I build software for renewable energy, and the occasional app for fun.</p>
     </section>
-    
-    <section id="projects" class="projects">
-        <h2>My Projects</h2>
-        <div class="project-list">
-            <div class="project-card">
-                <img src="project1.jpg" alt="Project 1">
-                <h3>Project 1</h3>
-                <p>Description of project 1.</p>
-            </div>
-            <div class="project-card">
-                <img src="project2.jpg" alt="Project 2">
-                <h3>Project 2</h3>
-                <p>Description of project 2.</p>
-            </div>
+
+    <section id="apps" class="section wrap" aria-labelledby="apps-title">
+      <div class="section-head reveal">
+        <h2 id="apps-title"><span class="num mono">01</span> <span data-i18n="nav.apps">Apps</span></h2>
+        <p class="mono muted" data-i18n="apps.note">Things you can open and use.</p>
+      </div>
+
+      <div class="tiles">
+        <a class="tile tile-main reveal" href="https://karaoke.jessicarouillon.com/control.html">
+          <span class="tile-top mono">
+            <span><span data-i18n="tile.app">App</span> · 01</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </span>
+          <span class="tile-title">Karaoke</span>
+          <span class="tile-bottom">
+            <span class="tile-desc" data-i18n="karaoke.desc">Queue songs, pick the YouTube video, and play it full screen on the TV. Built for a karaoke night.</span>
+            <span class="tags mono">
+              <span>YouTube</span><span data-i18n="karaoke.tag1">Queue</span><span data-i18n="karaoke.tag2">TV mode</span><span>EN / FR</span>
+            </span>
+          </span>
+        </a>
+
+        <div class="tile tile-empty reveal" role="group" aria-label="Next app, coming soon" data-i18n-aria="aria.soon">
+          <span class="tile-top mono"><span><span data-i18n="tile.app">App</span> · 02</span></span>
+          <span class="plus" aria-hidden="true">+</span>
+          <span class="tile-bottom">
+            <span class="tile-desc muted" data-i18n="tile.soon">The next app will land here.</span>
+          </span>
         </div>
+      </div>
     </section>
-    
-    <section id="contact" class="contact">
-        <h2>Contact Me</h2>
-        <p><a href="mailto:jessica.rouillon.tech@gmail.com">Email</a></p>
+
+    <div class="strip" aria-hidden="true">
+      <div class="strip-track mono">
+        <span>Python</span><span>JavaScript</span><span>C</span><span>C++</span><span>Bash</span><span>Django</span><span>PostgreSQL</span><span>MariaDB</span><span>Docker</span><span>Kubernetes</span><span>Grafana</span><span>InfluxDB</span><span>Nginx</span><span>Git</span><span>Ignition</span><span>Claude Code</span>
+        <span>Python</span><span>JavaScript</span><span>C</span><span>C++</span><span>Bash</span><span>Django</span><span>PostgreSQL</span><span>MariaDB</span><span>Docker</span><span>Kubernetes</span><span>Grafana</span><span>InfluxDB</span><span>Nginx</span><span>Git</span><span>Ignition</span><span>Claude Code</span>
+      </div>
+    </div>
+    <p class="sr-only"><span data-i18n="strip.sr">Tools I work with:</span> Python, JavaScript, C, C++, Bash, Django, PostgreSQL, MariaDB, Docker, Kubernetes, Grafana, InfluxDB, Nginx, Git, Ignition, Claude Code.</p>
+
+    <section id="projects" class="section wrap" aria-labelledby="projects-title">
+      <div class="section-head reveal">
+        <h2 id="projects-title"><span class="num mono">02</span> <span data-i18n="nav.projects">Projects</span></h2>
+        <p class="mono muted" data-i18n="projects.note">Things to read about and look under the hood.</p>
+      </div>
+
+      <ol class="rows">
+        <li class="reveal">
+          <a class="row" href="https://github.com/lechonitaaa/karaoke">
+            <span class="row-num mono">01</span>
+            <span class="row-main">
+              <span class="row-title">Karaoke</span>
+              <span class="row-desc" data-i18n="p1.desc">A karaoke queue with a TV screen, YouTube search, and an Excel export of the night.</span>
+            </span>
+            <span class="row-tags mono">JavaScript · YouTube API</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li class="reveal">
+          <a class="row" href="https://github.com/lechonitaaa/cub3d">
+            <span class="row-num mono">02</span>
+            <span class="row-main">
+              <span class="row-title">cub3D</span>
+              <span class="row-desc" data-i18n="p4.desc">A Wolfenstein-style 3D game in C, built on raycasting: textured walls, minimap, doors and collisions. Made at 42 with a teammate.</span>
+            </span>
+            <span class="row-tags mono">C · Raycasting</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li class="reveal">
+          <a class="row" href="https://github.com/lechonitaaa/jessicarouillon.github.io">
+            <span class="row-num mono">03</span>
+            <span class="row-main">
+              <span class="row-title" data-i18n="p2.title">This website</span>
+              <span class="row-desc" data-i18n="p2.desc">Hand-written, with no framework and no tracking. Hosted on GitHub Pages.</span>
+            </span>
+            <span class="row-tags mono">HTML · CSS · JavaScript</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li class="reveal">
+          <div class="row row-empty">
+            <span class="row-num mono">04</span>
+            <span class="row-main">
+              <span class="row-title muted" data-i18n="p3.title">More on the way</span>
+            </span>
+          </div>
+        </li>
+      </ol>
     </section>
+
+    <section id="about" class="section wrap" aria-labelledby="about-title">
+      <div class="section-head reveal">
+        <h2 id="about-title"><span class="num mono">03</span> <span data-i18n="nav.about">About</span></h2>
+      </div>
+
+      <div class="about reveal">
+        <p class="statement" data-i18n-html="about.text">I work as a <mark>fullstack developer</mark> in the <mark>renewable energy</mark> sector. I trained at <mark>42</mark>, I climb, I sing (hence the karaoke), and I take food seriously.</p>
+        <dl class="facts mono">
+          <div><dt data-i18n="facts.role">Role</dt><dd data-i18n="facts.roleV">Fullstack developer</dd></div>
+          <div><dt data-i18n="facts.sector">Sector</dt><dd data-i18n="facts.sectorV">Renewable energy</dd></div>
+          <div><dt data-i18n="facts.school">School</dt><dd>42 · IESEG</dd></div>
+          <div><dt data-i18n="facts.off">Off-screen</dt><dd data-i18n="facts.offV">Climbing · Singing · Food</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact wrap" aria-labelledby="contact-title">
+      <div class="section-head reveal">
+        <h2 id="contact-title"><span class="num mono">04</span> <span data-i18n="nav.contact">Contact</span></h2>
+      </div>
+      <p class="big-cta reveal"><span data-i18n="contact.lead">Let's talk.</span><br>
+        <a href="mailto:jessica.rouillon.tech@gmail.com">jessica.rouillon.tech@gmail.com</a>
+      </p>
+      <p class="links mono reveal">
+        <a href="https://www.linkedin.com/in/jessicarouillon">LinkedIn ↗</a>
+        <a href="https://github.com/lechonitaaa">GitHub ↗</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap mono">
+      <span>© <span id="year">2026</span> Jessica Rouillon</span>
+      <span data-i18n="footer.built">Written by hand. No cookies, no tracking.</span>
+    </div>
+  </footer>
 </body>
 </html>
