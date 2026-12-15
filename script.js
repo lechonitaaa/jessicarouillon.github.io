@@ -28,7 +28,7 @@
       "projects.note": "Things to read about and look under the hood.",
       "p1.desc": "A karaoke queue with a TV screen, YouTube search, and an Excel export of the night.",
       "p2.title": "This website",
-      "p2.desc": "Hand-written, with no framework and no tracking. Hosted on GitHub Pages.",
+      "p2.desc": "Hand-written, with no framework and no ad tracking. Hosted on GitHub Pages.",
       "p4.desc": "A Wolfenstein-style 3D game in C, built on raycasting: textured walls, minimap, doors and collisions. Made at 42 with a teammate.",
       "p3.title": "More on the way",
       "about.text":
@@ -41,7 +41,7 @@
       "facts.off": "Off-screen",
       "facts.offV": "Climbing · Singing · Food",
       "contact.lead": "Let's talk.",
-      "footer.built": "Written by hand. No cookies, no tracking.",
+      "footer.built": "Written by hand. No cookies, just an anonymous visit counter.",
       typing: ["fullstack developer", "renewable energy", "karaoke host"],
     },
     fr: {
@@ -67,7 +67,7 @@
       "projects.note": "Des projets à lire, pour regarder sous le capot.",
       "p1.desc": "Une file de karaoké avec écran TV, recherche YouTube et export Excel de la soirée.",
       "p2.title": "Ce site",
-      "p2.desc": "Écrit à la main, sans framework et sans traceur. Hébergé sur GitHub Pages.",
+      "p2.desc": "Écrit à la main, sans framework et sans traceur publicitaire. Hébergé sur GitHub Pages.",
       "p4.desc": "Un jeu 3D à la Wolfenstein en C, basé sur le raycasting : murs texturés, minimap, portes et collisions. Réalisé à 42 en binôme.",
       "p3.title": "D'autres arrivent",
       "about.text":
@@ -80,7 +80,7 @@
       "facts.off": "Hors écran",
       "facts.offV": "Escalade · Chant · Cuisine",
       "contact.lead": "Parlons-en.",
-      "footer.built": "Écrit à la main. Pas de cookies, pas de traceurs.",
+      "footer.built": "Écrit à la main. Pas de cookies, juste un compteur de visites anonyme.",
       typing: ["développement fullstack", "énergies renouvelables", "animation karaoké"],
     },
   };
