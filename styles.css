@@ -82,6 +82,7 @@ nav a:hover { color: var(--green); border-color: var(--green); }
 .tile-main { grid-column: span 8; background: var(--green); color: #000; transition: background 0.25s, color 0.25s; }
 .tile-main:hover, .tile-main:focus-visible { background: var(--bg); color: var(--green); }
 .tile-side { grid-column: span 4; }
+.tile-wide { grid-column: 1 / -1; min-height: clamp(15rem, 24vw, 21rem); }
 .tile-side .tile-title { font-size: clamp(2rem, 4.2vw, 3.6rem); line-height: 1; overflow-wrap: anywhere; }
 .tile-empty { grid-column: span 4; border: 1px dashed #3a3a3a; color: var(--muted); }
 
